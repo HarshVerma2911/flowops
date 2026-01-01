@@ -1,0 +1,40 @@
+Project Setup & Execution Logs
+=============================
+
+Backend
+-------
+- Node.js and Express server initialized successfully.
+- Server runs on port 5000 using environment-based configuration.
+- MongoDB connection established using MongoDB Atlas.
+- Database collections created dynamically for users, contributors, and submissions.
+- JWT-based authentication implemented for login and protected routes.
+- Password hashing verified using bcrypt during user registration.
+- All API endpoints tested and returning expected responses.
+- Error handling verified for invalid requests and authentication failures.
+
+Frontend
+--------
+- React application initialized using Vite for faster development builds.
+- Tailwind CSS configured and applied for consistent UI styling.
+- Application runs successfully on local development server.
+- Authentication flow tested: Register → Login → Dashboard.
+- JWT token stored securely in localStorage after login.
+- Protected routes restrict access to dashboard for unauthenticated users.
+- API calls successfully fetch and update contributors and submissions.
+- State updates reflected correctly in the UI after create, update, and delete actions.
+
+Testing
+-------
+- Backend APIs tested using Postman for all CRUD operations.
+- Authentication APIs tested for valid and invalid credentials.
+- Contributors module tested for create, update (status), and delete operations.
+- Submissions module tested for create, status update, and delete operations.
+- Dashboard data verified to update correctly based on API responses.
+- UI tested for loading states, error states, and empty states.
+
+Status
+------
+- Application setup completed successfully.
+- All core features functioning as expected.
+- Project ready for review and evaluation.
+
